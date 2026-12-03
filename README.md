@@ -1,8 +1,8 @@
 # is-unix
 
-![Last version](https://img.shields.io/github/tag/Kikobeats/is-unix.svg?style=flat-square)
-[![Coverage Status](https://img.shields.io/coveralls/Kikobeats/is-unix.svg?style=flat-square)](https://coveralls.io/github/Kikobeats/is-unix)
-[![NPM Status](https://img.shields.io/npm/dm/is-unix.svg?style=flat-square)](https://www.npmjs.org/package/is-unix)
+[![Last version](https://img.shields.io/github/v/tag/Kikobeats/is-unix?style=flat-square)](https://github.com/Kikobeats/is-unix/releases)
+[![Coverage Status](https://img.shields.io/coverallsCoverage/github/Kikobeats/is-unix?style=flat-square)](https://coveralls.io/github/Kikobeats/is-unix)
+[![NPM Status](https://img.shields.io/npm/dm/is-unix?style=flat-square)](https://www.npmjs.com/package/is-unix)
 
 > Determines if a platform is UNIX-like.
 
